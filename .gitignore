@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+
+*.user
+*.suo
+
+TestResults/
+
+packages/
+
+
+
+
+https://github.com/Gangasagara/hca-day1-practice
+
